@@ -1,5 +1,5 @@
 ---
-name: your-skill-name
+name: mawulorm-skill-me
 description: One or two sentences. Say WHAT the skill does and WHEN to use it.
   A system decides whether to load the skill from this line, so be specific.
 ---
